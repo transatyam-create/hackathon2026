@@ -1,0 +1,14 @@
+{
+  "name": "mediroute",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev --workspace=@mediroute/web",
+    "build:web": "npm run build --workspace=@mediroute/web",
+    "typecheck": "npm run typecheck --workspace=@mediroute/web"
+  }
+}
